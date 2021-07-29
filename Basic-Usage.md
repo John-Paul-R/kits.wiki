@@ -20,3 +20,11 @@ their inventory is full.)
 
 Brigadier suggestions are enabled, and will only suggest kits the player has
 permissions for.
+
+### Removing Kits
+
+Command: `/kit remove <kit_name>`\
+Requires Permission: `kits.manage`
+
+To remove a kit, simply type `/kit remove <kit_name>`. This *irreversibly and
+completely* **deletes** the specified kit from the server, for all users.
