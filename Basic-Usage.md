@@ -28,3 +28,14 @@ Requires Permission: `kits.manage`
 
 To remove a kit, simply type `/kit remove <kit_name>`. This *irreversibly and
 completely* **deletes** the specified kit from the server, for all users.
+
+
+#### Reset a single kit for a player
+
+Command: `/kit resetPlayerKit <player> <kit_name>`\
+Requires Permission: `kits.manage`
+
+#### Reset all kits for a player
+
+Command: `/kit resetPlayer <player>`\
+Requires Permission: `kits.manage`
