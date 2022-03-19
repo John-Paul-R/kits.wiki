@@ -29,6 +29,7 @@ Requires Permission: `kits.manage`
 To remove a kit, simply type `/kit remove <kit_name>`. This *irreversibly and
 completely* **deletes** the specified kit from the server, for all users.
 
+### Reset kit cooldowns
 
 #### Reset a single kit for a player
 
@@ -39,3 +40,17 @@ Requires Permission: `kits.manage`
 
 Command: `/kit resetPlayer <player>`\
 Requires Permission: `kits.manage`
+
+### Starter Kit
+
+To grant a kit only when players first join the server, you can set the kit as the starter kit.
+
+To do so, specify the kit's name as the `starter_kit` in the kits config file (`config/kits.properties`)
+e.g.
+
+```properties
+#Kits Config
+#Config Documentation: https://github.com/John-Paul-R/kits/wiki/Basic-Usage
+#Sat Jan 15 10:28:49 EST 2022
+starter_kit=myKitName
+```
