@@ -18,8 +18,21 @@ If they have permissions to use the specified kit, and that kit is not on
 cooldown for them, they receive the kit in their inventory (or on the ground if
 their inventory is full.)
 
+#### Claiming kits through the GUI
+
+To open the GUI, run `/kits`. Each item in the opened inventory corresponds to
+a kit. Click to claim!
+
 Brigadier suggestions are enabled, and will only suggest kits the player has
 permissions for.
+
+### Set Kit Display Item
+
+Command: `/kit setDisplayItem <kit_name> <item_identifier>`\
+Requires Permission: `kits.manage`
+
+To change how a kit is displayed in the GUI, run `/kit setDisplayItem <kit_name> <item_identifier>`.
+This will make the item render as the specified item when it is available to be claimed.
 
 ### Removing Kits
 
