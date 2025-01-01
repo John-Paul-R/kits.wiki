@@ -67,3 +67,11 @@ e.g.
 #Sat Jan 15 10:28:49 EST 2022
 starter_kit=myKitName
 ```
+
+Additionally, you can choose whether receiving this starter kit on join will trigger the cooldown for that kit or not via the `starter_kit_set_cooldown` config option.
+
+## Additional Customization via Config (`config/kits.properties`) 
+
+### `/kits` menu title
+
+By default, `/kits` opens a menu with the title `"Claim Kit"`. You can change this by modifying the value of the `kits_menu_title` property to something else.
